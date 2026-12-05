@@ -20,3 +20,18 @@ verify_jwt = true
 # JWT gateway plus getUser and listing ownership verification in the function.
 [functions.approve-listing]
 verify_jwt = true
+
+[functions/create-connect-account-link]
+verify_jwt = true
+
+[functions/get-connect-status]
+verify_jwt = true
+
+[functions/create-marketplace-checkout]
+verify_jwt = false
+
+[functions/marketplace-connect-webhook]
+verify_jwt = false
+
+[functions/get-seller-orders]
+verify_jwt = true
