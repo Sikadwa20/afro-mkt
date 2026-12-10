@@ -5,7 +5,6 @@
       navHome: 'Home',
       navShop: 'Shop',
       navCategories: 'Categories',
-      navHow: 'How it Works',
       navSell: 'Sell on AfroMkt',
       navSignIn: 'Sign In',
       navGetStarted: 'Get Started',
@@ -97,6 +96,35 @@
       heroBadge: 'Lanzamiento primero en Portugal · Hecho para la diáspora', heroLineOne: 'Compra Africano.', heroLineThree: 'Vive Africano.', heroDescription: 'AfroMkt une cultura, comercio y comunidad en un marketplace digital audaz — ayudando a vendedores africanos en Portugal a llegar a compradores que ya valoran la autenticidad.', heroPrimary: 'Explorar marketplace', heroSecondary: 'Hazte vendedor', heroNote: 'Vendedores confiables, descubrimiento local y una experiencia viva.', panelBadge: 'Impulso del marketplace', panelTitle: 'Un escaparate premium para la economía de la diáspora africana', panelText: 'Desde comida y belleza hasta moda, servicios y hogar, AfroMkt da más presencia a los vendedores y una mejor forma de descubrir productos.', statOneValue: '4', statOneLabel: 'Idiomas disponibles para la comunidad', statTwoValue: 'UE', statTwoLabel: 'Lanzamiento en Portugal con ambición europea', statThreeValue: '24/7', statThreeLabel: 'Visibilidad constante para crear confianza', statFourValue: 'Live', statFourLabel: 'Onboarding de vendedores ya abierto', storyEyebrow: 'Por qué se siente diferente', storyTitle: 'Diseñado para celebrar negocios africanos con más energía, confianza y orgullo.', storyCopy: 'AfroMkt no es solo otro tablero de productos. Es un marketplace cultural hecho para que los vendedores se vean premium y para que los compradores descubran productos más cercanos a su identidad.', storyOneTitle: 'Descubrimiento guiado por la cultura', storyOneText: 'Los compradores pasan de comida y moda a belleza, servicios y estilo de vida sin perder el sentido de identidad africana.', storyTwoTitle: 'Visibilidad pensada para vendedores', storyTwoText: 'AfroMkt da una tienda más limpia, categorías más claras y conexión directa por WhatsApp.', storyThreeTitle: 'Diseño listo para la diáspora', storyThreeText: 'Portugal es la primera etapa, pero la experiencia está pensada para una diáspora europea más amplia.', categoriesEyebrow: 'Explora el marketplace', categoriesTitle: 'Curado alrededor de las categorías que los clientes buscan primero.', categoriesCopy: 'AfroMkt está diseñado para momentos de compra de alta intención: básicos, productos culturales y servicios confiables.', catFood: 'Comida y Supermercado', catFoodText: 'Productos esenciales, ingredientes y sabores de casa que generan demanda repetida.', catFashion: 'Moda y Ropa', catFashionText: 'Looks con identidad, piezas del día a día y prendas para ocasiones.', catHair: 'Cabello y Belleza', catHairText: 'Trenzas, productos de belleza, skincare y profesionales de confianza.', catHome: 'Hogar y Estilo de Vida', catHomeText: 'Decoración, bienestar y toques culturales para hacer la diáspora más personal.', catServices: 'Servicios y Más', catServicesText: 'Negocios comunitarios que merecen más visibilidad y contacto fácil.', journeyEyebrow: 'Cómo funciona', journeyTitle: 'Un camino más simple entre descubrimiento y conexión con el vendedor.', journeyCopy: 'Los compradores pagan de forma segura con Stripe por un producto de un vendedor. El vendedor organiza la entrega directamente.', stepOneTitle: 'Descubrir', stepOneText: 'Los compradores entran en un escaparate fuerte y exploran por categoría, vendedor e historia del producto.', stepTwoTitle: 'Conectar', stepTwoText: 'Perfiles, revisiones y WhatsApp reducen la duda y aumentan la confianza.', stepThreeTitle: 'Crecer', stepThreeText: 'Más vendedores y categorías crean más razones para volver.', ctaBadge: 'Pagos a vendedores con Stripe Connect', ctaTitle: 'Lleva tus productos a un marketplace que se ve tan valioso como lo que vendes.', ctaText: 'Crea tu cuenta de vendedor, conecta Stripe para recibir pagos y publica productos para un pago seguro.', ctaPrimary: 'Empezar a vender', ctaSecondary: 'Abrir dashboard', footerTag: 'Marketplace de la comunidad africana', footerBrand: 'El marketplace líder de la comunidad africana. Lanzando en Portugal y creciendo globalmente para conectar cultura, comercio y comunidad.', footerMarketplace: 'Marketplace', footerShop: 'Explorar tienda', footerSeller: 'Hazte vendedor', footerHow: 'Cómo funciona', footerCategories: 'Categorías', footerCompany: 'Empresa', footerAbout: 'Sobre AfroMkt', footerDashboard: 'Dashboard del vendedor', footerContact: 'Contacto', footerLegal: 'Legal', footerTerms: 'Términos de servicio', footerPrivacy: 'Política de privacidad', footerCookies: 'Política de cookies', footerAgreement: 'Acuerdo de vendedor', footerBottom: '© 2026 AfroMkt (afro-mkt.com). Todos los derechos reservados.'
     }
   };
+
+  Object.assign(translations.en, {
+    heroDescription: 'Discover African products, shop securely with Stripe, and connect with sellers across Portugal.',
+    panelBadge: 'Shop AfroMkt', panelTitle: 'African products, all in one place',
+    panelText: 'Browse food, fashion, beauty, home goods, and services from community sellers.',
+    categoriesEyebrow: 'Categories', categoriesTitle: 'Shop by category',
+    categoriesCopy: 'Find the products and services you need from African community sellers.'
+  });
+  Object.assign(translations.pt, {
+    heroDescription: 'Descubra produtos africanos, compre com segurança através do Stripe e contacte vendedores em Portugal.',
+    panelBadge: 'Explore o AfroMkt', panelTitle: 'Produtos africanos num só lugar',
+    panelText: 'Explore comida, moda, beleza, artigos para casa e serviços de vendedores da comunidade.',
+    categoriesEyebrow: 'Categorias', categoriesTitle: 'Compre por categoria',
+    categoriesCopy: 'Encontre produtos e serviços de vendedores da comunidade africana.'
+  });
+  Object.assign(translations.fr, {
+    heroDescription: 'Découvrez des produits africains, payez en toute sécurité avec Stripe et contactez des vendeurs au Portugal.',
+    panelBadge: 'Découvrez AfroMkt', panelTitle: 'Des produits africains au même endroit',
+    panelText: 'Parcourez les produits alimentaires, la mode, la beauté, la maison et les services de vendeurs de la communauté.',
+    categoriesEyebrow: 'Catégories', categoriesTitle: 'Acheter par catégorie',
+    categoriesCopy: 'Trouvez des produits et services auprès de vendeurs de la communauté africaine.'
+  });
+  Object.assign(translations.es, {
+    heroDescription: 'Descubre productos africanos, compra con seguridad con Stripe y contacta con vendedores en Portugal.',
+    panelBadge: 'Explora AfroMkt', panelTitle: 'Productos africanos en un solo lugar',
+    panelText: 'Explora comida, moda, belleza, artículos para el hogar y servicios de vendedores de la comunidad.',
+    categoriesEyebrow: 'Categorías', categoriesTitle: 'Compra por categoría',
+    categoriesCopy: 'Encuentra productos y servicios de vendedores de la comunidad africana.'
+  });
 
   const rotatingWords = {
     en: ['Sell African.', 'Discover African.', 'Support African.'],
