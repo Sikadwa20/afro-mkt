@@ -13,7 +13,7 @@ This replaces new monthly seller subscriptions with Stripe Connect onboarding an
 
 1. Apply `seller_onboarding_launch.sql`, `automatic_listing_approval.sql`, then `stripe_connect_marketplace.sql` to the intended Supabase project. Review the SQL and verify project identity before applying.
 2. Deploy the changed functions: `create-connect-account-link`, `get-connect-status`, `create-marketplace-checkout`, `marketplace-connect-webhook`, `get-seller-orders`, `approve-listing`, and the closed `create-checkout-session` endpoint. Keep the existing `stripe-webhook` deployed so legacy subscriptions remain recorded and manageable.
-3. Publish the static website files, including the updated `sell.html`, `dashboard.html`, `shop.html`, and `success.html`.
+3. Publish the static website files, including `index.html`, `shop.html`, `dashboard.html`, `success.html`, `policies.html`, and `_redirects`. Legacy seller entry links redirect to the dashboard.
 4. Verify with Stripe test mode using a test seller account and test card: finish hosted onboarding, confirm account capabilities, publish a listing, complete checkout, verify the connected-account charge and webhook-created marketplace order, and confirm the seller-only orders view. Check cancellation and failed-payment webhook events too.
 5. After verification, configure live-mode Connect and webhook secrets separately and run the same staged rollout before public checkout.
 
