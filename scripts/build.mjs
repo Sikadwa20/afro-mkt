@@ -5,7 +5,7 @@ await mkdir('dist');
 // Explicitly publish only visitor assets, never backend source or configuration.
 for (const name of await readdir('.')) {
   if (/\.html$/.test(name) || /^afromkt-.*\.png$/.test(name) ||
-      ['robots.txt', 'sitemap.xml', '_headers', 'config.js', 'marketing-consent.js', 'marketplace-search.js',
+      ['robots.txt', 'sitemap.xml', '_headers', '_redirects', 'config.js', 'marketing-consent.js', 'marketplace-search.js',
         'preview-theme.css', 'preview-theme.js', 'preview-home.js', 'preview-dashboard.css', 'preview-dashboard-ui.js', 'sell-page.js'].includes(name)) {
     if (/\.html$/.test(name)) {
       const html = await readFile(name, 'utf8');
