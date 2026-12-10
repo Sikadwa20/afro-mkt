@@ -853,11 +853,9 @@ body.nav-scrolled .nav-shell {
 @keyframes cardIn {
   from {
     opacity: 0;
-    transform: translateY(18px) scale(0.98);
   }
   to {
     opacity: 1;
-    transform: translateY(0) scale(1);
   }
 }
 
@@ -1925,5 +1923,69 @@ body.nav-scrolled .nav-shell {
   .toast {
     left: 12px;
     right: 12px;
+  }
+}
+
+
+/* A little depth on the storefront without making browsing feel busy. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .hero-panel.is-visible {
+    transform: perspective(1400px) rotateX(var(--tilt-x, 1deg)) rotateY(var(--tilt-y, -2deg));
+    transform-style: preserve-3d;
+    box-shadow: 24px 32px 72px rgba(5, 20, 13, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: transform 360ms cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 360ms ease;
+  }
+
+  .hero-panel.is-tilting {
+    transition-duration: 90ms, 360ms;
+  }
+
+  .hero-stat {
+    transform: translateZ(18px);
+    box-shadow: 0 12px 28px rgba(5, 20, 13, 0.14);
+  }
+
+  .product-card {
+    position: relative;
+    transform: perspective(1100px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(0);
+    transform-style: preserve-3d;
+    transition: transform 240ms cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 240ms ease;
+    will-change: transform;
+  }
+
+  .product-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    border-radius: inherit;
+    background: radial-gradient(circle at var(--pointer-x, 50%) var(--pointer-y, 0%), rgba(255, 255, 255, 0.34), transparent 42%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 240ms ease;
+  }
+
+  .product-card.is-tilting {
+    box-shadow: 0 28px 55px rgba(16, 41, 31, 0.18);
+    transition-duration: 90ms, 240ms;
+  }
+
+  .product-card.is-tilting::after {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 820px), (prefers-reduced-motion: reduce) {
+  .hero-panel.is-visible {
+    transform: none;
+  }
+
+  .hero-stat {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .product-card {
+    will-change: auto;
   }
 }
